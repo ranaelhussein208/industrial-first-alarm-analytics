@@ -1,0 +1,9 @@
+bit,alarm_tag,alarm_description,priority
+0,ESTOP,Emergency Stop,Critical
+1,MOTOR_TRIP,Motor Overload Trip,Critical
+2,LOW_AIR,Low Air Pressure,High
+3,GUARD_OPEN,Guard Door Open,High
+4,VFD_FAULT,VFD Fault,Critical
+5,JAM_DETECTED,Product Jam Detected,High
+6,SENSOR_FAULT,Sensor Fault,Medium
+7,LOW_LEVEL,Low Product Level,Medium
